@@ -1,0 +1,2 @@
+005c6a8fb1d2f55906491ba8464421aca3fda8afb12cc0b9e5b8f9876895ab0d  blackframe-launcher-debug.apk
+17f76047a214d2ad8861ce2fbe325dc949581c2de748e6c6611fdb4a352e13f4  heimdall-companion-debug.apk

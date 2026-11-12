@@ -1,0 +1,23 @@
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.keystore
+*.jks
+*.pepk
+secrets/
+.DS_Store
+*.log
+android/.gradle/
+dist/*.apk
+dist/*.aab
+# Iceglass is GPL — never ship or vendor it
+design/legacy-themes/
+**/*Iceglass*
+**/*iceglass*

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright 2026 Christian Wilford (s3v3n), Founder, Singular/ty Defense Solutions, LLC
+  SPDX-License-Identifier: Apache-2.0
+  Original Cerberus Control line art. Tintable white stroke. No third-party assets.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24"
+    android:tint="#FFFFFFFF">
+  <path android:pathData="M7,3 C5,3 4,5 5,7 L6,10 C7,12 9,12 10,10 C13,15 16,17 18,16 L20,15 C21,14 22,15 21,17 L19,20 C18,21 15,21 11,17 C6,12 3,8 4,6 L6,3.5 Z" android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="square" android:strokeLineJoin="miter"/>
+</vector>

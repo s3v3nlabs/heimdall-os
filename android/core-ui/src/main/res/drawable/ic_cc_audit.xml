@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright 2026 Christian Wilford (s3v3n), Founder, Singular/ty Defense Solutions, LLC
+  SPDX-License-Identifier: Apache-2.0
+  Original Cerberus Control line art. Tintable white stroke. No third-party assets.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24"
+    android:tint="#FFFFFFFF">
+  <path android:pathData="M6,3 H14 L18,7 V21 H6 Z" android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="square" android:strokeLineJoin="miter"/>
+  <path android:pathData="M14,3 V7 H18" android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="square" android:strokeLineJoin="miter"/>
+  <path android:pathData="M8,11 H16 M8,14 H16 M8,17 H13" android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="square" android:strokeLineJoin="miter"/>
+  <path android:pathData="M15,13.8 A3.2,3.2 0 1,1 15,20.2 A3.2,3.2 0 1,1 15,13.8 Z" android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="square" android:strokeLineJoin="miter"/>
+  <path android:pathData="M17.2,19.2 L20,22" android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="square" android:strokeLineJoin="miter"/>
+</vector>

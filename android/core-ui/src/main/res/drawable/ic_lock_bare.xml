@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright 2026 Christian Wilford (s3v3n), Founder, Singular/ty Defense Solutions, LLC
+  SPDX-License-Identifier: Apache-2.0
+  Original Iceglass Matte treatment: emblem only, no glass (for Compose tiles)
+  with slight grayscale gradient. No third-party (Iceglass GPL) assets.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M36,50 L36,40 C36,28 42,22 54,22 C66,22 72,28 72,40 L72,50"
+        android:fillColor="#00000000"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeAlpha="0.95"/>
+    <path
+        android:pathData="M30,50 L78,50 L78,90 L30,90 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="28"
+                android:endX="54"
+                android:endY="92">
+                <item android:offset="0" android:color="#FFFFFFFF"/>
+                <item android:offset="1" android:color="#FFB0B0B0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M54,62 A6,6 0 1,1 54,74 A6,6 0 1,1 54,62 Z" android:fillColor="#FF2A2A2A"/>
+    <path android:pathData="M54,72 L54,82" android:strokeWidth="3.5" android:strokeColor="#FF2A2A2A" android:fillColor="#00000000" android:strokeLineCap="round"/>
+</vector>

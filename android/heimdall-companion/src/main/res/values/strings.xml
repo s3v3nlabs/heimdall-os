@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Heimdall Companion</string>
+    <string name="credit">Christian Wilford (s3v3n), Founder, Singular/ty Defense Solutions, LLC</string>
+    <string name="fgs_notification">Heimdall companion is running locally. Network stays off unless you opted into hub sync.</string>
+</resources>

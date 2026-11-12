@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright 2026 Christian Wilford (s3v3n), Founder, Singular/ty Defense Solutions, LLC
+  SPDX-License-Identifier: Apache-2.0
+  Original Iceglass Matte treatment: emblem only, no glass (for Compose tiles)
+  with slight grayscale gradient. No third-party (Iceglass GPL) assets.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,32 C42,32 34,44 34,54 C34,72 44,90 54,94 M54,32 C66,32 74,44 74,54 C74,72 64,90 54,94 M54,40 C46,40 42,48 42,54 C42,68 48,84 54,88 M54,40 C62,40 66,48 66,54 C66,68 60,84 54,88 M54,48 C50,48 48,52 48,56 C48,66 51,78 54,80 M54,48 C58,48 60,52 60,56 C60,66 57,78 54,80 M38,46 C30,54 30,68 38,78 M70,46 C78,54 78,68 70,78"
+        android:fillColor="#00000000"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeAlpha="0.95"/>
+</vector>

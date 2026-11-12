@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright 2026 Christian Wilford (s3v3n), Founder, Singular/ty Defense Solutions, LLC
+  SPDX-License-Identifier: Apache-2.0
+  Original Iceglass Matte treatment: frosted squircle + bold white emblem
+  with slight grayscale gradient. No third-party (Iceglass GPL) assets.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- soft bloom -->
+    <path
+        android:pathData="M32,2 H76 A32,32 0 0,1 106,34 V76 A32,32 0 0,1 76,106 H32 A32,32 0 0,1 2,76 V34 A32,32 0 0,1 32,2 Z"
+        android:fillColor="#33FFFFFF"/>
+    <!-- frosted pane: radial luminous white to charcoal, alpha -->
+    <path android:pathData="M34,6 H74 A28,28 0 0,1 102,34 V74 A28,28 0 0,1 74,102 H34 A28,28 0 0,1 6,74 V34 A28,28 0 0,1 34,6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="42"
+                android:centerY="32"
+                android:gradientRadius="80">
+                <item android:offset="0" android:color="#6AFFFFFF"/>
+                <item android:offset="0.45" android:color="#33D0D0D0"/>
+                <item android:offset="1" android:color="#66111111"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- inner layered pane -->
+    <path
+        android:pathData="M36,12 H72 A22,22 0 0,1 96,36 V72 A22,22 0 0,1 72,96 H36 A22,22 0 0,1 12,72 V36 A22,22 0 0,1 36,12 Z"
+        android:fillColor="#14FFFFFF"/>
+    <!-- thin bright rim -->
+    <path
+        android:pathData="M34,6 H74 A28,28 0 0,1 102,34 V74 A28,28 0 0,1 74,102 H34 A28,28 0 0,1 6,74 V34 A28,28 0 0,1 34,6 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#E6FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.9"
+        android:strokeLineJoin="round"/>
+    <path
+        android:pathData="M46,44 L50,22 L54,40 L58,22 L62,44 C66,44 68,50 68,56 L70,68 C70,78 62,86 54,86 C46,86 38,78 38,68 L40,56 C40,50 42,44 46,44 Z M42,48 L34,24 L26,48 C16,50 12,58 14,66 C18,76 30,78 38,72 Z M66,48 L74,24 L82,48 C92,50 96,58 94,66 C90,76 78,78 70,72 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="28"
+                android:endX="54"
+                android:endY="92">
+                <item android:offset="0" android:color="#FFFFFFFF"/>
+                <item android:offset="1" android:color="#FFB0B0B0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M48,53.8 A2.2,2.2 0 1,1 48,58.2 A2.2,2.2 0 1,1 48,53.8 Z" android:fillColor="#FF1A1A1A"/>
+    <path android:pathData="M60,53.8 A2.2,2.2 0 1,1 60,58.2 A2.2,2.2 0 1,1 60,53.8 Z" android:fillColor="#FF1A1A1A"/>
+    <path android:pathData="M30,54.2 A1.8,1.8 0 1,1 30,57.8 A1.8,1.8 0 1,1 30,54.2 Z" android:fillColor="#FF1A1A1A"/>
+    <path android:pathData="M78,54.2 A1.8,1.8 0 1,1 78,57.8 A1.8,1.8 0 1,1 78,54.2 Z" android:fillColor="#FF1A1A1A"/>
+</vector>

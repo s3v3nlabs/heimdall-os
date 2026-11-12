@@ -1,0 +1,26 @@
+Heimdall OS (Phase 1)
+Copyright 2026 Christian Wilford (s3v3n), Founder, Singular/ty Defense Solutions, LLC
+
+Licensed under the Apache License, Version 2.0.
+
+This product is a distinct project. It is not GrapheneOS and is not
+affiliated with, endorsed by, or a partner of the GrapheneOS project
+or Motorola. Settings, documentation, and about screens must say
+"Heimdall OS (working name), based on GrapheneOS" when a forked OS
+image exists (Phase 2+). Phase 1 is sideloadable apps for stock
+GrapheneOS and does not replace or rebrand the OS.
+
+The Black Aurora theme is an original implementation matching the
+Singular/ty Command Hub "Black Aurora Labs" portal language
+(pure black, cold white, monospace, sharp 1px borders). The KUZE
+theme is an original implementation inspired by industrial / cyberpunk
+HUD launchers (silver field, charcoal tiles, hazard stripes). It does
+not include, and is not derived from, third-party KLWP preset assets
+or their verbatim copy.
+
+This product bundles JetBrains Mono (SIL Open Font License 1.1).
+See third_party/JetBrainsMono/OFL.txt.
+
+Upstream GrapheneOS and AOSP components, if later incorporated in
+Phase 2+, retain their own licenses (typically MIT for GrapheneOS
+standalone work, Apache-2.0 for AOSP, GPLv2 for the Linux kernel).

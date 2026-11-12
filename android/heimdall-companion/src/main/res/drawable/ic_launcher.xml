@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#0B0B0B" android:pathData="M0,0h108v108h-108z" />
+    <path android:strokeColor="#FF4A1C" android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M18,18h72v72h-72z" />
+    <!-- Three-head mark, original line art, exactly three heads. -->
+    <path android:fillColor="#FF4A1C"
+        android:pathData="M54,74 L54,58 C54,58 40,56 32,46 C28,41 26,34 30,32 C34,30 38,36 42,42 C42,42 40,28 48,28 C52,28 52,38 52,38 L54,38 L56,38 C56,38 56,28 60,28 C68,28 66,42 66,42 C70,36 74,30 78,32 C82,34 80,41 76,46 C68,56 54,58 54,58 Z" />
+    <path android:strokeColor="#ECECEC" android:strokeWidth="1.4"
+        android:fillColor="#00000000"
+        android:pathData="M30,78 L78,78 M54,26 L54,22 M22,54 L26,54 M82,54 L86,54" />
+</vector>

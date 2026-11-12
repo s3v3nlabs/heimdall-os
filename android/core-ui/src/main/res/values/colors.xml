@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ba_bg">#000000</color>
+    <color name="ba_fg">#FFFFFF</color>
+    <color name="ba_off">#0A0A0A</color>
+    <color name="ba_black">#000000</color>
+    <color name="ba_white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Heimdall.BlackAurora" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ba_bg</item>
+        <item name="android:colorBackground">@color/ba_bg</item>
+        <item name="android:statusBarColor">@color/ba_bg</item>
+        <item name="android:navigationBarColor">@color/ba_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColor">@color/ba_fg</item>
+        <item name="android:textColorHighlight">@color/ba_fg</item>
+        <item name="android:textColorHint">#80FFFFFF</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:colorAccent">@color/ba_fg</item>
+        <item name="android:fontFamily">@font/jetbrains_mono</item>
+    </style>
+</resources>
