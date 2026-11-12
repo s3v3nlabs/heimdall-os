@@ -15,10 +15,17 @@ Licensed under the Apache License, Version 2.0. See `LICENSE` and `NOTICE`.
 
 | APK | Application ID | Role |
 |-----|----------------|------|
-| `dist/blackframe-launcher-debug.apk` | `llc.singularitydefense.heimdall.launcher` | Optional default HOME launcher (Cerberus Control HUD) |
-| `dist/heimdall-companion-debug.apk` | `llc.singularitydefense.heimdall.companion` | Local Cerberus supervisor + optional Digital assistant app |
+| `dist/blackframe-launcher-debug.apk` | `llc.singularitydefense.heimdall.launcher` | Optional default HOME launcher (Cerberus Control HUD), debug-signed |
+| `dist/blackframe-launcher-release.apk` | same | Same app, signed with the local release keystore |
+| `dist/heimdall-companion-debug.apk` | `llc.singularitydefense.heimdall.companion` | Local Cerberus supervisor + optional Digital assistant app, debug-signed |
+| `dist/heimdall-companion-release.apk` | same | Same app, signed with the local release keystore |
 
-Both are `1.0.0-phase1`, `minSdk 31`, `targetSdk 36`.
+Both are `1.0.0-phase1`, `minSdk 31`, `targetSdk 36`. SHA-256 sums are
+in `dist/SHA256SUMS.txt`. The release APKs are signed with a
+**local-only** key (`CN=Heimdall OS local release, O=Singular/ty Defense
+Solutions LLC`); the keystore is gitignored and is not a Play/production
+upload key. See “Signed release” below. The local key’s certificate
+SHA-256 is `16622bc3f22598a0f76cf3b8378d02f12284627e0d44971b7685b97c13906d7d`.
 
 ## Honesty
 
@@ -112,9 +119,42 @@ JDK 17 and an Android SDK with `platforms;android-36` and
 cd android
 # write local.properties with sdk.dir=/path/to/sdk  (gitignored)
 export JAVA_HOME=/path/to/jdk17
-./gradlew test assembleDebug
-# APKs land in */build/outputs/apk/debug/ — copy to ../dist/
+./gradlew test assembleDebug assembleRelease
+# APKs land in */build/outputs/apk/{debug,release}/ — copy to ../dist/
 ```
+
+### Signed release
+
+`./gradlew assembleRelease` signs with a PKCS12 keystore at
+`android/keystore/heimdall-release.jks` when
+`android/keystore.properties` is present. Both files are gitignored
+(`*.jks`, `android/keystore/`, `android/keystore.properties`). A
+filled-in template is `android/keystore.properties.example`. If those
+files are missing, the release build falls back to the Android debug
+keystore so the task still succeeds.
+
+This is a local/dev signing key, generated on the build machine. It is
+**not** a Play Store or production upload key. Do not commit it. To
+mint your own:
+
+```sh
+# from android/
+mkdir -p keystore
+keytool -genkeypair -keystore keystore/heimdall-release.jks -storetype PKCS12 \
+  -alias heimdall -keyalg RSA -keysize 3072 -validity 10000 \
+  -dname 'CN=Heimdall OS local release, OU=Heimdall, O=Singular/ty Defense Solutions LLC, C=US'
+# then copy keystore.properties.example to keystore.properties and fill in
+```
+
+### Rendered previews
+
+`design/cerberus-control/screenshots/` has high-fidelity rendered
+previews of the launcher and companion in all six palettes and the
+phone, fold two-pane, and tabletop layouts. They are **not** device
+screenshots — every image is bannered, and values are `UNAVAILABLE`.
+See `design/cerberus-control/screenshots/README.md` for why an
+emulator / Paparazzi capture was not feasible on the build box, and
+how to re-render from the Compose palette and layout source.
 
 A full clean-clone of a *device* (new GrapheneOS flash, new profiles,
 Seedvault, new Auditor baseline) is documented in `docs/CLEAN-CLONE.md`.

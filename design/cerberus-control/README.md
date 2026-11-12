@@ -57,3 +57,11 @@ Light or Dark, then one of three accents (launcher settings):
 References: `accents/dark-white.jpg`, `accents/dark-red.jpg`,
 `accents/light-white.jpg`, `accents/light-red.jpg`. Fine print is our
 own; mock figures remain fictional.
+
+## Rendered previews
+
+`screenshots/` holds high-fidelity rendered previews of the launcher
+and companion in all six palettes and the phone / fold / tabletop
+layouts. They are **not** device screenshots — see
+`screenshots/README.md`. Re-run with
+`python3 design/cerberus-control/screenshots/render_previews.py`.

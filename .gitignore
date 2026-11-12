@@ -21,3 +21,5 @@ dist/*.aab
 design/legacy-themes/
 **/*Iceglass*
 **/*iceglass*
+android/keystore.properties
+android/keystore/

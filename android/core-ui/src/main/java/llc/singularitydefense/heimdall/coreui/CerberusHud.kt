@@ -20,7 +20,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -156,6 +155,7 @@ fun FcnPanel(
     serial: String,
     modifier: Modifier = Modifier,
     title: String? = null,
+    headerAction: (@Composable () -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
     val palette = LocalPalette.current
@@ -176,11 +176,15 @@ fun FcnPanel(
                             letterSpacing = 1.5.sp,
                         ),
                     )
-                    Text(
-                        serial,
-                        style = HeimdallTypography.labelSmall.copy(color = palette.accent, fontSize = 8.sp),
-                    )
+                    if (serial.isNotBlank()) {
+                        Text(
+                            serial,
+                            style = HeimdallTypography.labelSmall.copy(color = palette.accent, fontSize = 8.sp),
+                        )
+                    }
                 }
+                // Trailing slot sits in the header row (clear of the 36.dp hazard corner).
+                headerAction?.invoke()
             }
             if (title != null) {
                 Text(
@@ -301,7 +305,23 @@ fun HeimdallTerminalCard(
     onMenu: () -> Unit = {},
 ) {
     val palette = LocalPalette.current
-    FcnPanel(fcn = "HEIMDALL // CERBERUS", serial = "", modifier = modifier, title = null) {
+    FcnPanel(
+        fcn = "HEIMDALL // CERBERUS",
+        serial = "",
+        modifier = modifier,
+        title = null,
+        headerAction = {
+            // End padding clears the 36×16.dp hazard-stripe corner painted on the panel.
+            Text(
+                "☰",
+                color = palette.panelInk,
+                fontSize = 16.sp,
+                modifier = Modifier
+                    .clickable(onClick = onMenu)
+                    .padding(start = 8.dp, end = 28.dp, top = 2.dp, bottom = 2.dp),
+            )
+        },
+    ) {
         Spacer(Modifier.height(6.dp))
         Text(
             "VERIFIED BOOT: $verifiedBoot",
@@ -322,17 +342,6 @@ fun HeimdallTerminalCard(
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.padding(top = 6.dp),
-            )
-        }
-        Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.TopEnd) {
-            Text(
-                "☰",
-                color = palette.panelInk,
-                fontSize = 16.sp,
-                modifier = Modifier
-                    .offset(y = (-48).dp)
-                    .clickable(onClick = onMenu)
-                    .padding(4.dp),
             )
         }
     }

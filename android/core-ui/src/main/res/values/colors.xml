@@ -1,8 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="ba_bg">#000000</color>
-    <color name="ba_fg">#FFFFFF</color>
-    <color name="ba_off">#0A0A0A</color>
-    <color name="ba_black">#000000</color>
-    <color name="ba_white">#FFFFFF</color>
-</resources>
+<!-- Compose palettes in Palette.kt are the source of truth. This file is kept
+     so the library module has a values/ resource set; no Black Aurora leftovers. -->
+<resources />
